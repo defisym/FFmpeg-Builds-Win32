@@ -2,7 +2,7 @@
 
 # Source
 SCRIPT_REPO="https://git.code.sf.net/p/mingw-w64/mingw-w64.git"
-SCRIPT_COMMIT="57b595039040eaa15bece85b7cc71d952281b269"
+SCRIPT_COMMIT="41eb042358a52011b35350392130dcdc94a8ead8"
 
 # Mirror
 # SCRIPT_REPO="https://github.com/mingw-w64/mingw-w64.git"

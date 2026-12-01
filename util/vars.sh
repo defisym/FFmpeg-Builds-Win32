@@ -30,7 +30,7 @@ while [[ "$#" -gt 0 ]]; do
     shift
 done
 
-REPO="${GITHUB_REPOSITORY:-btbn/ffmpeg-builds}"
+REPO="${GITHUB_REPOSITORY:-ffmpeg-builds/ffmpeg-builds}"
 REPO="${REPO,,}"
 REGISTRY="${REGISTRY_OVERRIDE:-ghcr.io}"
 BASE_IMAGE="${REGISTRY}/${REPO}/base:latest"
@@ -71,6 +71,9 @@ ffbuild_ffver() {
         ;;
     *9.0*)
         echo 900
+        ;;
+    *9.1*)
+        echo 901
         ;;
     *)
         echo 99999999
